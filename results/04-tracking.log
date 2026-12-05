@@ -1,0 +1,4 @@
+Creating new Ultralytics Settings v0.0.8 file  
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+Saved annotated video to results\04-tracked.mp4
+Processed 795 frames and assigned 41 distinct track IDs.
